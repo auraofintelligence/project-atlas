@@ -1,0 +1,40 @@
+name: Reviewed repository About updates
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/metadata-audit/**'
+      - '.github/workflows/reviewed-repository-about.yml'
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: Apply the reviewed changes
+        type: boolean
+        default: false
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: reviewed-repository-about-updates
+  cancel-in-progress: false
+
+jobs:
+  reviewed-about:
+    if: github.repository == 'auraofintelligence/project-atlas' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Check topic preservation and scope guards
+        run: python3 -m unittest discover -s .github/metadata-audit -p 'test_runner.py' -v
+      - name: Preview or apply the reviewed About plan
+        env:
+          READ_TOKEN: ${{ github.token }}
+          REPOSITORY_METADATA_TOKEN: ${{ secrets.REPOSITORY_METADATA_TOKEN }}
+          APPLY_REQUESTED: ${{ github.event.inputs.apply || 'false' }}
+        run: python3 .github/metadata-audit/runner.py

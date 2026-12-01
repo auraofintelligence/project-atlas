@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 1,
+  "owner": "auraofintelligence",
+  "preparedDate": "2026-12-02",
+  "apply": false,
+  "reason": "Complete the 22 pending reviewed About/topic updates, preserving existing topics and all repository visibility and security settings.",
+  "repositories": [
+    {
+      "name": "Coimas-Opportunity-Engine",
+      "repositoryId": 1469800216,
+      "description": "Aura of Intelligence international opportunity workbench: compare initiative requirements, jurisdictions, funding pathways and evidence coverage using the curated portfolio and World Travel Patterns.",
+      "homepage": "https://auraofintelligence.github.io/Coimas-Opportunity-Engine/",
+      "addTopics": [
+        "jurisdiction-comparison"
+      ],
+      "existingTopics": [
+        "aura-of-intelligence",
+        "auraofintelligence-coimas-opportunity-engine",
+        "built-2026-11-24",
+        "coimas-opportunity-engine",
+        "evidence-based-research",
+        "founder-support",
+        "funding-research",
+        "international-opportunities",
+        "portfolio-management"
+      ],
+      "expectedDescriptionHash": "c408f586add1300938062e7bc86b13d79c377c6573e593f6b8deec000d433985",
+      "expectedHomepageHash": "4512513d20fd121f0684de43b6a7702c8a851640a58a1d03cb5ae70f85681341"
+    },
+    {
+      "name": "redlands-mayoral-campaign",
+      "repositoryId": 1449457480,
+      "description": "Redlands Civic Lab: Aura of Intelligence projects, civic simulation, local-government research, council-role Wiki and i C. infinity music. A public invitation to explore and collaborate.",
+      "homepage": "https://auraofintelligence.github.io/redlands-mayoral-campaign/",
+      "addTopics": [
+        "aura-of-intelligence",
+        "redlands-civic-lab",
+        "redlands-mayoral-campaign",
+        "auraofintelligence-redlands-mayoral-campaign",
+        "built-2026-11-07",
+        "civic-participation"
+      ],
+      "existingTopics": [
+        "artificial-intelligence",
+        "civic-tech",
+        "community-hours",
+        "community-projects",
+        "cooperatives",
+        "data-sovereignty",
+        "disaster-resilience",
+        "generative-ai",
+        "github-pages",
+        "joyful-responsible-abundance",
+        "local-government",
+        "mayoral-campaign",
+        "minjerribah",
+        "music",
+        "public-source",
+        "queensland",
+        "redland-city",
+        "redlands",
+        "sovereign-capacity"
+      ],
+      "expectedDescriptionHash": "59936991a41049c7fad2892f5bc9cbd24a4ef8c1a868381135ab907e1292f689",
+      "expectedHomepageHash": "60208310800ba8a3c4e58bea5047f9d5a780ce3cd5ff6f4f5761be79226591f6"
+    },
+    {
+      "name": "Sandy-Sports-Club",
+      "repositoryId": 1467793128,
+      "description": "Proposed Minjerribah community club within Aura of Intelligence: beginner sand sports, beach volleyball, pop-up sessions, outdoor LED cinema, volunteering, film and news, committee work and a digital clubhouse.",
+      "homepage": "https://sandysportsclub.com/",
+      "addTopics": [
+        "minjerribah",
+        "north-stradbroke-island",
+        "straddie",
+        "outdoor-cinema"
+      ],
+      "existingTopics": [
+        "aura-of-intelligence",
+        "auraofintelligence-sandy-sports-club",
+        "beach-volleyball",
+        "built-2026-11-22",
+        "club-management",
+        "community-sports",
+        "event-planning",
+        "ready-set-co-op",
+        "sand-sports",
+        "sandy-sports-club",
+        "volunteer-coordination"
+      ],
+      "expectedDescriptionHash": "2b93100ffe0d898fc9095f3f7109695c31ad3996615d61ac6f6c250c804c7589",
+      "expectedHomepageHash": "bf357a8e62fbd5cc3a003f83e6663a0717a356bcc4408081e90ffee3f9184da4"
+    },
+    {
+      "name": "PLFC-members-club",
+      "repositoryId": 1467175418,
+      "description": "Point Lookout Fishing Club digital clubhouse: local fishing education, member services, committee governance, events, fundraising, equipment and annual social-media planning, developed through Aura of Intelligence.",
+      "homepage": "https://plfc-clubhouse.auraofintelligence.workers.dev/",
+      "addTopics": [
+        "minjerribah",
+        "north-stradbroke-island",
+        "straddie",
+        "aura-of-intelligence",
+        "plfc-members-club",
+        "auraofintelligence-plfc-members-club",
+        "built-2026-11-22",
+        "fishing-club",
+        "recreational-fishing",
+        "club-management",
+        "committee-governance",
+        "volunteer-coordination",
+        "fishing-education",
+        "social-media-planning"
+      ],
+      "existingTopics": [],
+      "expectedDescriptionHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expectedHomepageHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "carnival-of-opportunities",
+      "repositoryId": 1455144179,
+      "description": "Small embeddable luck games for discovering Aura of Intelligence projects, prompts and opportunities.",
+      "homepage": "https://auraofintelligence.github.io/carnival-of-opportunities/",
+      "addTopics": [
+        "aura-of-intelligence",
+        "carnival-of-opportunities",
+        "auraofintelligence-carnival-of-opportunities",
+        "built-2026-11-12",
+        "browser-games",
+        "embeddable-games",
+        "interactive-discovery",
+        "random-selector",
+        "educational-games"
+      ],
+      "existingTopics": [],
+      "expectedDescriptionHash": "31b8e7c308bf2865c85e47cf07317c4637378a56205338b5e5c761d3475d0009",
+      "expectedHomepageHash": "011ead7e963987fc7450a39293d67635b4364453f75f21f56e50e5ad4f896c2d"
+    },
+    {
+      "name": "p4a-xyz-committees-inquiries",
+      "repositoryId": 1447938323,
+      "description": "P4A committees, inquiries and public participation across Australia, starting with Minjerribah and Redland City. All committee directories, searchable participation, council routes, scoped archives and relevant P4A connections.",
+      "homepage": "https://auraofintelligence.github.io/p4a-xyz-committees-inquiries/",
+      "addTopics": [
+        "aura-of-intelligence",
+        "p4a-xyz-committees-inquiries",
+        "auraofintelligence-p4a-xyz-committees-inquiries",
+        "built-2026-11-06",
+        "parliamentary-inquiries"
+      ],
+      "existingTopics": [
+        "australia",
+        "civic-participation",
+        "committees",
+        "council-participation",
+        "github-pages",
+        "local-government",
+        "minjerribah",
+        "p4a",
+        "parliament",
+        "public-consultation",
+        "public-inquiries",
+        "public-submissions",
+        "purple-party-for-australia",
+        "queensland",
+        "redland-city"
+      ],
+      "expectedDescriptionHash": "815301889533099f3cfef0dd52e2d64c3ea1933d0b58e18108e7a0d45542a0b2",
+      "expectedHomepageHash": "ffec7244fb0b5229bb478928a82c08937779e9f79bca7ed7f42cb10693af3310"
+    },
+    {
+      "name": "straddie-noticeboard-cloudflare",
+      "repositoryId": 1466526323,
+      "description": "Straddie Noticeboard Network: reviewed Minjerribah notices and events, with a proposed community screen network across phones, clubs, transport and public displays. Part of Aura of Intelligence and the ready SET Co-op proposal.",
+      "homepage": "https://straddie-noticeboard-cloudflare.auraofintelligence.workers.dev/",
+      "addTopics": [
+        "minjerribah",
+        "north-stradbroke-island",
+        "straddie",
+        "aura-of-intelligence",
+        "straddie-noticeboard-cloudflare",
+        "auraofintelligence-straddie-noticeboard-cloudflare",
+        "built-2026-11-21",
+        "community-noticeboard",
+        "digital-signage",
+        "local-news",
+        "community-events",
+        "ready-set-co-op",
+        "disaster-communication"
+      ],
+      "existingTopics": [],
+      "expectedDescriptionHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expectedHomepageHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "missing-middle-command-centre",
+      "repositoryId": 1474004885,
+      "description": "Public application source for the Aura of Intelligence Missing Middle private delivery workspace: postcode catchments, hosts, site briefs, funding, supplier work, signed records and local co-op readiness. Website link opens the fictional demo.",
+      "homepage": "https://missing-middle-command-centre-demo.auraofintelligence.workers.dev/",
+      "addTopics": [
+        "aura-of-intelligence",
+        "missing-middle-command-centre",
+        "auraofintelligence-missing-middle-command-centre",
+        "built-2026-11-27",
+        "project-management",
+        "infrastructure-planning",
+        "postcode-catchments",
+        "population-mapping",
+        "cooperative-handover",
+        "audit-trail",
+        "distributed-computing"
+      ],
+      "existingTopics": [],
+      "expectedDescriptionHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expectedHomepageHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "joyful-responsible-abundance",
+      "repositoryId": 1447007322,
+      "description": "Educational guide to Joyful Responsible Abundance, superintelligence and Australian sovereignty. Connected proposals, public projects, source papers, calculators and pathways from everyday agency to global cooperation.",
+      "homepage": "https://auraofintelligence.github.io/joyful-responsible-abundance/",
+      "addTopics": [
+        "aura-of-intelligence",
+        "auraofintelligence-joyful-responsible-abundance",
+        "superintelligence",
+        "ai-governance",
+        "data-sovereignty"
+      ],
+      "existingTopics": [
+        "accessibility",
+        "ai-alignment",
+        "artificial-intelligence",
+        "australia",
+        "built-2026-11-05",
+        "civic-tech",
+        "community",
+        "cooperatives",
+        "education",
+        "github-pages",
+        "joyful-responsible-abundance",
+        "public-source",
+        "sovereign-compute"
+      ],
+      "expectedDescriptionHash": "4f585108b519f00612a32071613e10f856fa85f0a1afcf70a438b4add8451a66",
+      "expectedHomepageHash": "5087120f15e6ec2c76ba1fb5b0942e1b3834e023378cab8ff276310ff359d7cb"
+    },
+    {
+      "name": "aura-civic-establishment",
+      "repositoryId": 1449385311,
+      "description": "A proposed 24/7 shared civic establishment: useful overlaps, building evidence, capacity calculators, workforce learning and local capability.",
+      "homepage": "https://auraofintelligence.github.io/aura-civic-establishment/",
+      "addTopics": [
+        "aura-civic-establishment",
+        "auraofintelligence-aura-civic-establishment",
+        "built-2026-11-07",
+        "shared-facilities",
+        "community-hub",
+        "space-planning",
+        "capacity-modelling"
+      ],
+      "existingTopics": [
+        "aura-of-intelligence",
+        "brisbane",
+        "civic-technology",
+        "community",
+        "github-pages",
+        "planning-tools",
+        "shared-spaces",
+        "workforce-development"
+      ],
+      "expectedDescriptionHash": "c814f21c909349fea10760c88306652990cb24fbb484e8f1acd4dc58274d32a5",
+      "expectedHomepageHash": "30b5bd19de51b945618708167cf062b6d4329aa7347714871951a54a1cec06b8"
+    },
+    {
+      "name": "p4a-membership",
+      "repositoryId": 1449374472,
+      "description": "P4A custom membership and civic collaboration workspace: constitution workbench, contribution ledgers and Gamify Democracy. Strange But True Public Source Licence.",
+      "homepage": "https://auraofintelligence.github.io/p4a-membership/",
+      "addTopics": [
+        "aura-of-intelligence",
+        "p4a-membership",
+        "auraofintelligence-p4a-membership",
+        "built-2026-11-07",
+        "constitution-builder",
+        "civic-induction",
+        "cooperative-governance"
+      ],
+      "existingTopics": [
+        "australia",
+        "civic-engagement",
+        "civic-tech",
+        "cloudflare-workers",
+        "community-governance",
+        "constitution",
+        "gamification",
+        "google-workspace",
+        "javascript",
+        "membership-management",
+        "p4a",
+        "participatory-democracy",
+        "transparency"
+      ],
+      "expectedDescriptionHash": "73cf7bcfa0f3cfe92ff98dd10fd769adf7b170bbe4a272efb734cef8cbb7886b",
+      "expectedHomepageHash": "f2d2bf70c790a7a7e77837332ebdc9d50e0277dd2314d1b74ede18549f82c0b5"
+    },
+    {
+      "name": "australian-legal-engine",
+      "repositoryId": 1348026637,
+      "description": "The robot lawyer, in code. Offline, citation-first reader for Australian statute law: parses acts into provisions, indexes them locally, answers only with quoted and addressed law. A Luke x Claude build.",
+      "homepage": "https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/",
+      "addTopics": [
+        "aura-of-intelligence",
+        "australian-legal-engine",
+        "auraofintelligence-australian-legal-engine",
+        "statute-parsing",
+        "legal-retrieval",
+        "offline-search",
+        "source-citations"
+      ],
+      "existingTopics": [
+        "australian-law",
+        "built-2026-08-27",
+        "citation-first",
+        "legal-information",
+        "local-first",
+        "python"
+      ],
+      "expectedDescriptionHash": "535b1b4483bf1f8dfd6d8ef86ae52f05b3bb06c14f16130287194a91ed33494c",
+      "expectedHomepageHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "australian-law-2012-lukes-relevance",
+      "repositoryId": 1347923463,
+      "description": "Australian legal-literacy method within Aura of Intelligence: follow the fine print from personal documents into applicable law, inspect the 2012 source cabinet and prepare AI-supported legal research.",
+      "homepage": "https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/",
+      "addTopics": [
+        "aura-of-intelligence",
+        "auraofintelligence-australian-law-2012",
+        "legal-literacy",
+        "legal-document-analysis",
+        "personal-legal-research"
+      ],
+      "existingTopics": [
+        "australian-law",
+        "australian-law-2012-lukes-relevance",
+        "built-2026-08-27",
+        "github-pages",
+        "legal-information",
+        "public-guide",
+        "source-led"
+      ],
+      "expectedDescriptionHash": "3246fda6f06d05374ad0e0055a8880378fad6b0d1630ad42294d76812092367f",
+      "expectedHomepageHash": "8bed3b25a98759514a9b2730e69d5b59383f0eba8f8ffa75b68c5714eccf5269"
+    },
+    {
+      "name": "ready-set-co-op-cultural-intelligence-node",
+      "repositoryId": 1354371350,
+      "description": "One local cultural compute node: a practical, repeatable plan for collaboration, useful workloads and chosen connections.",
+      "homepage": "https://auraofintelligence.github.io/ready-set-co-op-cultural-intelligence-node/",
+      "addTopics": [
+        "aura-of-intelligence",
+        "auraofintelligence-cultural-intelligence-node",
+        "cultural-computing",
+        "community-infrastructure",
+        "local-ai"
+      ],
+      "existingTopics": [
+        "australia",
+        "built-2026-09-02",
+        "community-compute",
+        "cooperative",
+        "cultural-collaboration",
+        "decentralised-intelligence",
+        "digital-twin",
+        "dunwich",
+        "github-pages",
+        "indigenous-data-sovereignty",
+        "local-compute",
+        "minjerribah",
+        "multimodal-models",
+        "ready-set-co-op-cultural-intelligence-node",
+        "sovereign-technology"
+      ],
+      "expectedDescriptionHash": "d4d1d733e1ece585eef20b078bf97ecf26c2736240db0839f32c822d8e34ef5b",
+      "expectedHomepageHash": "ae6e19a5cbd1120f507c8d52e3464bc4eb151a9ed8e48004aa74526f29c8989c"
+    },
+    {
+      "name": "ready-set-co-op-trust-hub",
+      "repositoryId": 1245323972,
+      "description": "Ready Sustainable Employment and Training Cooperative: proposed local shared services, work and volunteering, member courses, course authoring, evidence reviews and co-op formation. Part of the Aura of Intelligence master system.",
+      "homepage": "https://readysetco-op.com/",
+      "addTopics": [
+        "aura-of-intelligence",
+        "cooperatives",
+        "sustainable-employment",
+        "vocational-learning",
+        "learning-management-system",
+        "course-authoring",
+        "volunteer-coordination",
+        "credential-verification",
+        "committee-governance",
+        "cloudflare-workers"
+      ],
+      "existingTopics": [
+        "auraofintelligence-ready-set-co-op-trust-hub",
+        "built-2026-05-21",
+        "community-planning",
+        "community-wealth",
+        "github-pages",
+        "minjerribah",
+        "public-proposal",
+        "ready-set-co-op",
+        "ready-set-co-op-trust-hub"
+      ],
+      "expectedDescriptionHash": "32925ffdbcd952ad0a033740b714f1b3814581b227b8fcf42153442f4dee1232",
+      "expectedHomepageHash": "5f505ebb956385626d66a52ac8cd32128d20e159b81fe2bb284930be90abc2df"
+    },
+    {
+      "name": "auraofintelligence.github.io",
+      "repositoryId": 1298108646,
+      "description": "Aura of Intelligence - A Bridge to The Infinite. Rebuilt as a fast, static site.",
+      "homepage": "https://auraofintelligence.github.io/",
+      "addTopics": [
+        "auraofintelligence-github-io",
+        "auraofintelligence-home",
+        "personal-ai",
+        "digital-twin",
+        "cognitive-architecture",
+        "human-ai-interaction",
+        "self-sovereign-data"
+      ],
+      "existingTopics": [
+        "aura-of-intelligence",
+        "built-2026-07-12",
+        "digital-sovereignty",
+        "github-pages",
+        "local-first",
+        "static-site"
+      ],
+      "expectedDescriptionHash": "f7e85cf1e5c2d139b23834032c636b433108934be0cd3c327f2aae9c9798a861",
+      "expectedHomepageHash": "001c8fc0ccf15f0af9b424197f103af981eae560b81158355e583f092ab9c464"
+    },
+    {
+      "name": "moreton-bay-community-wealth-and-mutuals",
+      "repositoryId": 1263643573,
+      "description": "Plain-English public concept exploring community wealth, mutual protection and Indigenous data sovereignty across the Moreton Bay islands.",
+      "homepage": "https://auraofintelligence.github.io/moreton-bay-community-wealth-and-mutuals/",
+      "addTopics": [
+        "aura-of-intelligence",
+        "auraofintelligence-moreton-bay-mutuals",
+        "mutual-protection",
+        "community-wealth-funds",
+        "community-ownership"
+      ],
+      "existingTopics": [
+        "built-2026-06-09",
+        "community-wealth",
+        "github-pages",
+        "indigenous-data-sovereignty",
+        "moreton-bay",
+        "moreton-bay-community-wealth-and-mutuals",
+        "public-guide"
+      ],
+      "expectedDescriptionHash": "92ee1ea8bd3eef0161927c4b1345f9ba541ef817beb20a6f07fc78a537d31eb6",
+      "expectedHomepageHash": "cd9287428ed80d8d6197c20693b2ac97ca0f84120418e3cf703c77747d9e962f"
+    },
+    {
+      "name": "strange-but-true",
+      "repositoryId": 1222474282,
+      "description": "Luke Nathan Hayes's practical services and creative doorway within Aura of Intelligence: tech and AI help, websites, event media, grants, public speaking, music and community projects on Minjerribah.",
+      "homepage": "https://auraofintelligence.github.io/strange-but-true/",
+      "addTopics": [
+        "aura-of-intelligence",
+        "ai-literacy",
+        "technology-support",
+        "filmmaking",
+        "public-speaking",
+        "grant-writing",
+        "creative-services"
+      ],
+      "existingTopics": [
+        "ai-tools",
+        "auraofintelligence-strange-but-true",
+        "built-2026-04-27",
+        "community-projects",
+        "github-pages",
+        "minjerribah",
+        "static-site",
+        "strange-but-true"
+      ],
+      "expectedDescriptionHash": "df2b11bd90be5fc7dbf94825a81320c310a2834a448a7cfcafa7821d9bc24c7a",
+      "expectedHomepageHash": "b7faad04018c972c7b41f5efb261ad3f1b40b97908ec58fc6a51bb2e999fa465"
+    },
+    {
+      "name": "outreach-cms",
+      "repositoryId": 1440881002,
+      "description": "Worldwide contact workbench for GAJRA Earth, P4A and Web3 Sensorium, with a Google Sheets CMS, private contact workspace and GitHub Pages automations.",
+      "homepage": "https://auraofintelligence.github.io/outreach-cms/",
+      "addTopics": [
+        "aura-of-intelligence",
+        "outreach-cms",
+        "auraofintelligence-outreach-cms",
+        "built-2026-10-31",
+        "relationship-management",
+        "international-cooperation",
+        "sister-cities",
+        "source-provenance"
+      ],
+      "existingTopics": [
+        "community-networks",
+        "gajra",
+        "github-pages",
+        "google-sheets",
+        "outreach",
+        "web3-sensorium"
+      ],
+      "expectedDescriptionHash": "4846a1c5a720964c008c6c3efc21eea2be998ecb531d8decab721bde8ebda196",
+      "expectedHomepageHash": "8b3bcdf94c18fd290b24283ac2ae4c953687c197c6dd16e9832954d5f7e79978"
+    },
+    {
+      "name": "project-atlas",
+      "repositoryId": 1353007991,
+      "description": "A human-friendly magazine atlas of Aura of Intelligence projects, live pages, build history and evidence-backed connections.",
+      "homepage": "https://auraofintelligence.github.io/project-atlas/",
+      "addTopics": [
+        "project-directory",
+        "project-provenance",
+        "knowledge-graph",
+        "pattern-ancestry"
+      ],
+      "existingTopics": [
+        "aura-of-intelligence",
+        "auraofintelligence-project-atlas",
+        "built-2026-09-01",
+        "github-pages",
+        "open-source",
+        "portfolio",
+        "project-atlas",
+        "project-navigation"
+      ],
+      "expectedDescriptionHash": "377d017940ca2c7798aa016e56e3e7cacbff0758b64b07590a38b0b3abf84bf8",
+      "expectedHomepageHash": "313e907d90741036f17f3d4e2afaf0e93cfed7991ee1b2a4633e1521478ec5ec"
+    },
+    {
+      "name": "p4a-xyz-cinema",
+      "repositoryId": 1291742856,
+      "description": "P4A civic workbench within Aura of Intelligence: democratic participation, electorate and council maps, public evidence, legal research, policy exploration, sovereignty and the non-monetary C-Hour model.",
+      "homepage": "https://p4a.xyz/",
+      "addTopics": [
+        "aura-of-intelligence",
+        "civic-participation",
+        "participatory-democracy",
+        "local-government",
+        "electorate-maps",
+        "public-evidence",
+        "legal-information",
+        "data-sovereignty"
+      ],
+      "existingTopics": [
+        "auraofintelligence-p4a-xyz-cinema",
+        "australian-politics",
+        "built-2026-07-07",
+        "civic-prototype",
+        "github-pages",
+        "luke-and-claude",
+        "p4a",
+        "p4a-xyz-cinema",
+        "static-site"
+      ],
+      "expectedDescriptionHash": "af265891365ac7ac88f5808b2728d0a5bb5ade5cf30a6d9030b6c9e207e92333",
+      "expectedHomepageHash": "3aee944d66f1b3c67059f40dc3deaf54fe0f55d2c43680c97006039e6b17f222"
+    },
+    {
+      "name": "sandworm-subterranean-systems",
+      "repositoryId": 1268828931,
+      "description": "Exploratory public concept for careful subterranean transport, materials, energy and resilience systems around Moreton Bay.",
+      "homepage": "https://sandworm-subterranean-systems.auraofintelligence.workers.dev/",
+      "addTopics": [
+        "aura-of-intelligence",
+        "utility-tunnels",
+        "underground-infrastructure",
+        "geopolymers",
+        "circular-materials",
+        "island-resilience",
+        "cloudflare-workers"
+      ],
+      "existingTopics": [
+        "auraofintelligence-sandworm-subterranean-systems",
+        "built-2026-06-14",
+        "clean-energy",
+        "github-pages",
+        "moreton-bay",
+        "sandworm-subterranean-systems",
+        "subterranean-systems",
+        "systems-design",
+        "transport"
+      ],
+      "expectedDescriptionHash": "180d8f3cf24749601c0f46d2f7117ba3a263fd37436d7ad04e6cd7fe52be69db",
+      "expectedHomepageHash": "e82efcb01bc71b4310b98e8f18ba63c4adb423016885f02b1347aaf1f0645e08"
+    }
+  ]
+}
