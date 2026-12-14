@@ -137,6 +137,7 @@ The later direction emphasises locally rooted associations, federation rather th
 | Initiative | Public destination and treatment |
 | --- | --- |
 | Gamify Democracy | [gamifydemocracy.com](https://gamifydemocracy.com/), a distinct civic participation initiative. Its record uses the exact official website mark at `https://gamifydemocracy.com/assets/mark.svg`, not P4A artwork. |
+| Sandworm Island Infrastructure | [Visual command centre](https://sandworm-subterranean-systems.auraofintelligence.workers.dev/command-centre) for the Gumpi ferry proposal, Straddie and SMBI maps and Mallon workshop. The original Sandworm project keeps its own record. |
 | Ready SET Co-op | [Public participation website](https://ready-setco.auraofintelligence.workers.dev/index.html), a proposed cooperative umbrella. Its sourced tide emblem is stored locally; the Trust Hub, media, cultural intelligence node and noticeboard are related projects, not interchangeable identities. |
 | Straddie Noticeboard Network | [Current Cloudflare deployment](https://straddie-noticeboard-cloudflare.auraofintelligence.workers.dev/). Its earlier repository is labelled as an earlier prototype, with lineage and cooperative connections retained. |
 | Point Lookout Fishing Club | [Cloudflare clubhouse](https://plfc-clubhouse.auraofintelligence.workers.dev/), linked from its repository-backed Atlas record. |

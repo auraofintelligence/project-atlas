@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedOn": "2026-11-24",
+  "reviewedOn": "2026-12-15",
   "projects": [
     {
       "name": "gamify-democracy",
@@ -113,6 +113,51 @@
       "iconAsset": "assets/external-icons/ready-set-co-op.svg",
       "iconSource": "https://github.com/auraofintelligence/ready-set-co-op-trust-hub/blob/main/assets/ready-setco-tide-192.png",
       "iconNote": "Original tide emblem used by the Ready SETCO homepage."
+    },
+    {
+      "name": "sandworm-island-infrastructure",
+      "title": "Sandworm Island Infrastructure",
+      "publicPage": "https://sandworm-subterranean-systems.auraofintelligence.workers.dev/command-centre",
+      "repositoryUrl": null,
+      "firstBuilt": "2026-11-26",
+      "buildConfidence": "First Cloudflare edition commit df04699",
+      "repositoryCreatedAt": null,
+      "description": "Start with the Gumpi ferry terminal upgrade on Minjerribah. The visual command centre connects the two-way Dunwich loop, the Straddie subway map, Southern Moreton Bay Islands (SMBI) household utilities, the separate inter-island passenger model and the Mallon Street workshop. Explore tunnelling, machines and uses for excavated sand.",
+      "lifecycle": {
+        "status": "current",
+        "note": "Cloudflare island infrastructure edition. The ferry proposal and simulations are independent concept work."
+      },
+      "sourceLinks": [
+        {
+          "title": "Gumpi ferry proposal",
+          "url": "https://sandworm-subterranean-systems.auraofintelligence.workers.dev/gumpi"
+        },
+        {
+          "title": "Island infrastructure source and tests",
+          "url": "https://github.com/auraofintelligence/sandworm-subterranean-systems/tree/cloudflare-first-principles"
+        },
+        {
+          "title": "First Cloudflare edition",
+          "url": "https://github.com/auraofintelligence/sandworm-subterranean-systems/commit/df04699"
+        }
+      ],
+      "families": [
+        {
+          "id": "circular-making-infrastructure",
+          "title": "Circular making and local infrastructure",
+          "role": "member"
+        }
+      ],
+      "relatedRepositories": [
+        {
+          "name": "sandworm-subterranean-systems",
+          "reason": "The island infrastructure edition is maintained on the Cloudflare branch of Sandworm Subterranean Systems."
+        }
+      ],
+      "iconColour": "#102732",
+      "iconAsset": "assets/external-icons/sandworm-island-infrastructure.svg",
+      "iconSource": "https://sandworm-subterranean-systems.auraofintelligence.workers.dev/sandworm-mark.png",
+      "iconNote": "Sandworm mark from the island infrastructure site."
     }
   ]
 }
