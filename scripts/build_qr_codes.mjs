@@ -38,6 +38,7 @@ function publicTarget(project) {
   try {
     const url = new URL(target);
     if (url.protocol !== "https:") throw new Error("The URL is not HTTPS");
+    if (/(^|\.)chatgpt\.site\.*$/i.test(url.hostname)) throw new Error("Disallowed public host");
   } catch (error) {
     throw new Error(`${project.name}: QR target is invalid (${error.message})`);
   }

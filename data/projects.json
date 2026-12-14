@@ -676,7 +676,7 @@
       "name": "7-mile-admin-prep",
       "title": "7-Mile Planning and Administration",
       "repositoryUrl": "https://github.com/auraofintelligence/7-mile-admin-prep",
-      "publicPage": "https://seven-mile-planning-admin.auraofintelligence.chatgpt.site",
+      "publicPage": "https://auraofintelligence.github.io/7-mile-admin-prep/",
       "firstBuilt": "2026-10-10",
       "buildStatus": "evidenced",
       "buildConfidence": "confirmed in post-audit refresh",
@@ -16305,7 +16305,7 @@
           "name": "7-mile-admin-prep",
           "title": "7-Mile Planning and Administration",
           "repositoryUrl": "https://github.com/auraofintelligence/7-mile-admin-prep",
-          "publicPage": "https://seven-mile-planning-admin.auraofintelligence.chatgpt.site",
+          "publicPage": "https://auraofintelligence.github.io/7-mile-admin-prep/",
           "labels": [
             "newly completed project linked in the 2026-10-19 refresh"
           ],

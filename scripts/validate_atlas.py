@@ -11,6 +11,8 @@ import sys
 from pathlib import Path
 from urllib.parse import urlparse
 
+from build_atlas_data import allowed_host
+
 
 ACCOUNT = "auraofintelligence"
 REPOSITORY_PREFIX = f"https://github.com/{ACCOUNT}/"
@@ -39,7 +41,7 @@ def valid_https_url(value: object) -> bool:
     if not isinstance(value, str):
         return False
     parsed = urlparse(value)
-    return parsed.scheme == "https" and bool(parsed.netloc)
+    return parsed.scheme == "https" and allowed_host(value)
 
 
 def qr_stem(value: str) -> str:
@@ -54,6 +56,11 @@ def main() -> int:
 
     root = args.root.resolve()
     errors: list[str] = []
+    # Check source snapshots and standalone sites too, before a rebuild can restore an old link.
+    for source in (root / "data").glob("*.json"):
+        for url in re.findall(r'https?://[^"\s]+', source.read_text(encoding="utf-8"), re.I):
+            if not allowed_host(url):
+                fail(errors, f"{source.name} contains a disallowed public destination")
     for relative in (
         "index.html", "projects.html", "site-map.html", "volunteer.html", "styles.css", "app.js", "package.json",
         "pattern-ancestry.html", "pattern-braid.html", "pattern-eras.html", "pattern-gajra.html",

@@ -18,6 +18,7 @@ import json
 import re
 from pathlib import Path
 from typing import Any
+from urllib.parse import unquote, urlsplit
 
 
 ACCOUNT = "auraofintelligence"
@@ -42,11 +43,17 @@ def clean_text(value: Any) -> str:
     return " ".join(str(value or "").replace(chr(8212), "-").replace("\r", " ").replace("\n", " ").split())
 
 
+def allowed_host(url: str) -> bool:
+    # Match the host only, including subdomains and a trailing DNS dot.
+    host = unquote(urlsplit(url).hostname or "").lower().rstrip(".")
+    return bool(host) and not ("." + host).endswith(".chatgpt.site")
+
+
 def clean_url(value: Any, *, allow_blank: bool = True) -> str | None:
     url = clean_text(value)
     if not url and allow_blank:
         return None
-    if not HTTP_URL.match(url):
+    if not HTTP_URL.match(url) or not allowed_host(url):
         raise ValueError(f"Expected a public HTTPS URL, got {url!r}")
     return url
 
